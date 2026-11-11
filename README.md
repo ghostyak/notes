@@ -109,7 +109,7 @@ Ghostyak Notes는 무료입니다. 필기는 기간 제한 없이 무료이고, 
 - 문서 3개를 넘는 결과는 몇 개의 문서에 몇 곳이 더 있는지만 알려 줍니다. 문서를 열어 그 안에서 찾는 것은 제한이 없습니다.
 - 30일은 기기의 시계로 셉니다(인터넷을 쓰지 않습니다). 기기의 날짜를 되돌리면 30일이 끝난 것으로 보고, 한도도 다시 채워지지 않습니다.
 - **Pro는 한 번만 결제합니다.** 구독이 아니고 구매 뒤 업데이트가 포함되며, 키 하나로 Windows PC 3대까지 활성화할 수 있습니다. [제품 페이지](https://www.ghostyak.com/ko/product/notes#pricing)의 **Pro 구매** 단추로 결제하면 라이선스 키를 메일로 보내 드리고, 앱의 설정 → 라이선스에 키를 넣으면 됩니다.
-- 이 조건은 v1.0.7부터입니다. 그 전 버전은 30일이 지나면 문자인식, 모든 문서에서 찾기, 모든 북마크, 모든 표시한 글, 미니맵을 쓸 수 없습니다.
+- 이 조건은 v1.0.8부터입니다. 그 전 버전은 30일이 지나면 문자인식, 모든 문서에서 찾기, 모든 북마크, 모든 표시한 글, 미니맵을 쓸 수 없습니다.
 
 ## 자주 쓰는 단축키
 
@@ -182,7 +182,7 @@ Ghostyak Notes는 오픈소스가 아닙니다. 이 저장소는 설치 파일�
 - OCR Auto Mode and Performance Mode are Pro only. AI chat, an opt-in Labs feature, allows 30 questions a month.
 - Everything else stays free: writing, page editing, in-document search, the minimap, export, and print.
 
-Limits reset on the 1st of each month. Your documents, annotations, and already recognized text are never deleted. Pro is a one-time purchase with no subscription and updates included, and one key activates up to 3 Windows PCs. Buy it on the [product page](https://www.ghostyak.com/en/product/notes#pricing); the license key arrives by email and goes into Settings → License. These terms apply from v1.0.7; earlier versions turn OCR, library search, all bookmarks, all marked text, and the minimap off after 30 days.
+Limits reset on the 1st of each month. Your documents, annotations, and already recognized text are never deleted. Pro is a one-time purchase with no subscription and updates included, and one key activates up to 3 Windows PCs. Buy it on the [product page](https://www.ghostyak.com/en/product/notes#pricing); the license key arrives by email and goes into Settings → License. These terms apply from v1.0.8; earlier versions turn OCR, library search, all bookmarks, all marked text, and the minimap off after 30 days.
 
 Feedback and bug reports are welcome in [Issues](../../issues). The app version is shown under the ⓘ button at the right end of the tab bar.
 
