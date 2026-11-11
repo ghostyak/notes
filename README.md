@@ -21,7 +21,7 @@
 
 ![PDF에 필기한 화면](images/02-annotate.png)
 
-> **30일 체험판입니다.** 처음 실행한 날부터 30일 동안 모든 기능을 쓸 수 있고, 기간이 끝나도 필기는 계속 쓸 수 있습니다. 자세한 것은 아래 [체험판](#체험판)을 읽어 주세요.
+> **무료로 쓸 수 있습니다.** 처음 실행한 날부터 30일 동안은 Pro 기능까지 모두 쓸 수 있고, 그 뒤에도 필기는 계속 무료입니다. 자세한 것은 아래 [무료와 Pro](#무료와-pro)를 읽어 주세요.
 
 ## 무엇을 할 수 있나
 
@@ -64,7 +64,8 @@
 
 - **인터넷 없이 모두 동작합니다.** 글자 인식(OCR)도 기기 안에서 합니다. 문서의 내용을 밖으로 보내지 않고, 계정도 없습니다.
   - 글을 선택하고 "사전"을 누르면 그 낱말의 사전 검색 화면이 기본 브라우저로 열립니다. 누를 때만 일어납니다.
-  - Pro 라이선스를 활성화하거나 해제할 때와, 활성화한 기기를 켜서 라이선스를 확인할 때 결제 대행사(Freemius)에 요청을 보냅니다. 체험판은 보내지 않습니다.
+  - Pro 라이선스를 활성화하거나 해제할 때와, 활성화한 기기를 켜서 라이선스를 확인할 때 결제 대행사(Dodo Payments)에 요청을 보냅니다. 라이선스를 활성화하지 않았으면 보내지 않습니다.
+  - 앱을 켤 때 하루에 한 번까지 GitHub Releases에서 최신 버전 번호만 읽어, 새 버전이 있으면 알립니다. 설정의 "새 버전 알림"에서 끌 수 있습니다.
   - 실험실에서 AI를 켜고 모델 내려받기를 누르면 모델 파일을 Hugging Face에서 받습니다.
 - **문서는 `문서\Ghostyak Notes` 폴더에 평범한 파일(`.gnote`)로 있습니다.** 이 폴더를 복사해 두면 그것이 백업입니다. 앱을 지워도 이 폴더는 남습니다.
 - **원본 PDF는 바꾸지 않습니다.** 필기는 따로 저장되고, 필기를 넣은 PDF가 필요하면 내보냅니다.
@@ -81,25 +82,34 @@
 | 설치 파일 크기 | 약 75MB |
 | 필요한 것 | Microsoft Edge WebView2 런타임. Windows 11에는 들어 있고, 없으면 설치 프로그램이 내려받아 깝니다(이때만 인터넷이 필요합니다) |
 
-**새 버전으로 올리기**: 자동 업데이트는 없습니다. 새 설치 파일을 내려받아 그대로 실행하면 됩니다. 문서는 그대로 남고, 체험 기간은 늘어나지 않습니다.
+**새 버전으로 올리기**: 자동 업데이트는 없습니다. 새 버전이 나오면 앱이 알려 주고, 새 설치 파일을 내려받아 그대로 실행하면 됩니다. 문서는 그대로 남고, 처음 30일은 늘어나지 않습니다.
 
-## 체험판
+## 무료와 Pro
 
-v1.0.0부터 설치본은 모두 30일 체험판입니다.
+Ghostyak Notes는 무료입니다. 필기는 기간 제한 없이 무료이고, 처음 30일은 Pro 기능까지 모두 쓸 수 있습니다.
 
-- **처음 실행한 날부터 30일 동안 모든 기능을 씁니다.** 기간은 기기마다 한 번이고, 새 버전을 설치해도 늘어나지 않습니다. 베타를 쓰던 PC에 v1.0.0을 설치하면 체험이 새로 시작됩니다.
-- **기간이 끝나도 필기는 계속 쓸 수 있습니다.** 아래 표의 Pro 기능만 쓸 수 없게 됩니다. 만든 문서와 필기, 이미 인식한 글은 그대로 남습니다.
+- **처음 실행한 날부터 30일 동안은 Pro와 똑같습니다.** 이 30일은 기기마다 한 번이고, 새 버전을 설치해도 늘어나지 않습니다. 베타를 쓰던 PC는 정식 버전을 설치하면 30일이 새로 시작됩니다.
+- **30일이 지나도 무료로 계속 씁니다.** 문자인식과 모든 문서에서 찾기는 한도 안에서 쓰고, 만든 문서와 필기, 이미 인식한 글은 그대로 남습니다.
 
-| 기간이 끝난 뒤에도 되는 것 | Pro 기능 |
-|---|---|
-| 문서 읽기, 필기, 글 표시, 북마크, 목차, 링크, 쪽 편집, 실행 취소 | 문자인식(OCR): 이 쪽, 여러 쪽, 문서 전체 |
-| 새 노트, 문서 합치기, PDF 가져오기, 문서 정리 | 문자인식(OCR) 자동모드, 성능모드 |
-| 문서 안에서 찾기, 빠른 이동 | 모든 문서에서 한 번에 찾기 |
-| 이미 인식한 글 찾기와 복사 | 홈의 모든 북마크, 모든 표시한 글 |
-| 필기를 넣은 PDF로 내보내기, 인쇄 | 미니맵 |
+| 기능 | 무료 (처음 30일이 지난 뒤) | Pro |
+|---|---|---|
+| 문서 읽기, 필기, 글 표시, 북마크, 목차, 링크, 쪽 편집, 실행 취소 | 제한 없음 | 제한 없음 |
+| 새 노트, 문서 합치기, PDF 가져오기, 문서 정리 | 제한 없음. 문서 수 제한도 없음 | 제한 없음 |
+| 문서 안에서 찾기, 빠른 이동, 미니맵, 사전 찾기 | 제한 없음 | 제한 없음 |
+| 이미 인식한 글 찾기와 복사 | 제한 없음 | 제한 없음 |
+| 필기를 넣은 PDF로 내보내기, 인쇄 | 제한 없음 | 제한 없음 |
+| 문자인식(OCR): 이 쪽, 여러 쪽, 문서 전체 | **한 달에 500쪽** | 제한 없음 |
+| 문자인식(OCR) 자동모드, 성능모드 | 쓸 수 없음 | 됨 |
+| 모든 문서에서 한 번에 찾기 | **결과를 문서 3개까지** | 모든 결과 |
+| 홈의 모든 북마크, 모든 표시한 글 | **문서 3개까지** | 모든 문서 |
+| AI 대화(설정의 실험실에서 켠 뒤) | **한 달에 30번** | 제한 없음 |
 
-- 기간은 기기의 시계로 셉니다(인터넷을 쓰지 않습니다). 기기의 날짜를 되돌리면 기간이 끝난 것으로 봅니다.
-- Pro 기능을 계속 쓰려면 Pro가 필요합니다. Pro는 일회 구매이고 구매 뒤 업데이트가 포함되며, 키 하나로 기기 3대까지 활성화할 수 있습니다. 구매 기능은 만들고 있으며 곧 제공될 예정입니다. 자세한 내용은 [체험판과 Pro 비교](https://www.ghostyak.com/ko/product/notes#pricing)에서 볼 수 있습니다.
+- 한도는 매달 1일에 다시 채워집니다. 남은 문자인식 쪽 수는 도구 모음의 OCR 단추를 펼치면 맨 위에 보입니다.
+- 문자인식 한도는 직접 시킨 인식만 셉니다. 문서를 열면 저절로 인식하는 자동모드는 무료에서 돌지 않습니다.
+- 문서 3개를 넘는 결과는 몇 개의 문서에 몇 곳이 더 있는지만 알려 줍니다. 문서를 열어 그 안에서 찾는 것은 제한이 없습니다.
+- 30일은 기기의 시계로 셉니다(인터넷을 쓰지 않습니다). 기기의 날짜를 되돌리면 30일이 끝난 것으로 보고, 한도도 다시 채워지지 않습니다.
+- **Pro는 한 번만 결제합니다.** 구독이 아니고 구매 뒤 업데이트가 포함되며, 키 하나로 Windows PC 3대까지 활성화할 수 있습니다. [제품 페이지](https://www.ghostyak.com/ko/product/notes#pricing)의 **Pro 구매** 단추로 결제하면 라이선스 키를 메일로 보내 드리고, 앱의 설정 → 라이선스에 키를 넣으면 됩니다.
+- 이 조건은 v1.0.7부터입니다. 그 전 버전은 30일이 지나면 문자인식, 모든 문서에서 찾기, 모든 북마크, 모든 표시한 글, 미니맵을 쓸 수 없습니다.
 
 ## 자주 쓰는 단축키
 
@@ -127,7 +137,7 @@ v1.0.0부터 설치본은 모두 30일 체험판입니다.
 
 ## 더 알아보기
 
-- 제품 소개와 체험판·Pro 안내: [ghostyak.com/ko/product/notes](https://www.ghostyak.com/ko/product/notes)
+- 제품 소개와 무료·Pro 안내: [ghostyak.com/ko/product/notes](https://www.ghostyak.com/ko/product/notes)
 - 새 버전 소식: [GhostYak 블로그](https://www.ghostyak.com/ko/blog)
 
 ## 의견과 버그
@@ -160,12 +170,19 @@ Ghostyak Notes는 오픈소스가 아닙니다. 이 저장소는 설치 파일�
 - Search inside a document or across your whole library. Scanned PDFs are recognized on-device (OCR: Korean, English, Japanese).
 - Bookmarks, outline, page thumbnails, page editing, in-document links, folders, tabs.
 - Export to PDF with your annotations, and print.
-- Works offline with no account, and your documents are never uploaded. The app goes online only for Pro license activation and checks and for AI model downloads you start yourself. Documents are plain files in `Documents\Ghostyak Notes`.
+- Works offline with no account, and your documents are never uploaded. The app goes online only for Pro license activation and checks, a once-a-day check for a newer version number on GitHub Releases (you can turn it off in Settings), and AI model downloads you start yourself. Documents are plain files in `Documents\Ghostyak Notes`.
 - The interface is available in Korean and English.
 
 **Install**: download `ghostyak-notes-latest-x64-setup.exe` from [Releases](../../releases/latest) and run it. The installer is not code-signed yet, so Windows SmartScreen will warn you: choose "More info" → "Run anyway". Requires Windows 10/11 (64-bit).
 
-**Trial**: since v1.0.0 every build is a 30-day trial. All features work for 30 days from first launch, once per device; installing a newer build does not extend it. After that you can keep annotating and using everything else; only OCR (including single pages), Auto Mode, Performance Mode, searching all documents, all bookmarks and all marked text on the home screen, and the minimap turn off. Your documents, annotations, and already recognized text are never deleted. Those features require Pro, a one-time purchase with updates included that activates up to 3 devices; purchasing is coming soon. See [trial vs. Pro](https://www.ghostyak.com/en/product/notes#pricing).
+**Free and Pro**: Ghostyak Notes is free to use, and writing has no time limit. For 30 days from first launch every Pro feature works without limits, once per device; installing a newer build does not extend it. After that, on the free plan:
+
+- OCR you start yourself (this page, multiple pages, whole document) covers 500 pages a month.
+- Searching all documents, and all bookmarks and all marked text on the home screen, show results from up to 3 documents. The rest is reported only as a count.
+- OCR Auto Mode and Performance Mode are Pro only. AI chat, an opt-in Labs feature, allows 30 questions a month.
+- Everything else stays free: writing, page editing, in-document search, the minimap, export, and print.
+
+Limits reset on the 1st of each month. Your documents, annotations, and already recognized text are never deleted. Pro is a one-time purchase with no subscription and updates included, and one key activates up to 3 Windows PCs. Buy it on the [product page](https://www.ghostyak.com/en/product/notes#pricing); the license key arrives by email and goes into Settings → License. These terms apply from v1.0.7; earlier versions turn OCR, library search, all bookmarks, all marked text, and the minimap off after 30 days.
 
 Feedback and bug reports are welcome in [Issues](../../issues). The app version is shown under the ⓘ button at the right end of the tab bar.
 
